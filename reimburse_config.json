@@ -1,0 +1,20 @@
+{
+  "corpid": "your_corpid_here",
+  "secret": "your_wecom_secret_here",
+  "trusted_ip": "your_trusted_ip_here",
+  "template_id": "your_template_id_here",
+  "smart_sheet": {
+    "file_id": "your_file_id_here",
+    "sheet_id": "your_sheet_id_here",
+    "url": "https://your-docs.qq.com/smartsheet/your_file_id"
+  },
+  "creators": [
+    {"userid": "your_userid_here", "name": "员工姓名占位"},
+    {"userid": "your_name_here", "name": "your_name_here"}
+  ],
+  "approver_config": {
+    "use_template_approver": 0,
+    "approver": [{"attr": 1, "userid": ["your_name_here"]}]
+  },
+  "note": "支持多人发起：每笔报销前按实际报销人指定 creator_userid，从 creators 名单选或临时输入；所有报销人须在自建应用可见范围内，否则报 301025。"
+}
